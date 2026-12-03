@@ -29,7 +29,7 @@
 - 💻 **Currently working on:** Sharpening Software Development skills, JavaScript, TypeScript, Data Structures & Algorithms
 - 👩‍💻 **Currently learning:** Python, Deep Learning, Machine Learning, Computer Vision, Generative AI, Agentic AI Workflows, Advanced System Design, Database Architecture, and Scalable API Design
 - 🖥️ **Looking to collaborate on:** Open source projects, research papers, Kaggle competitions, and deep learning with TensorFlow / PyTorch
-- 📚 **Fun fact:** I love problem-solving, reading research papers, and traveling
+- 📚 **Fun fact:** I love problem-solving and reading research papers
 
 ---
 
